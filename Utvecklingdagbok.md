@@ -1,3 +1,31 @@
+#2018-02-02
+
+## Vad har jag gjort idag?
+
+Jag har skapat min första Division för sidans main body och har även skapat en fungerande hamburgermeny.
+
+## Vad har jag lärt mig/vad var svårt
+
+Jag har lärt mig hur man gör en meny med javascript och även om det var rätt klurigt att få det att fungera på rätt sätt då jag behövde flytta hela menyn till andra sidan av skärmen fick jag det ändå att fungera. Jag har även lärt mig hur man anpassar bilder till olika skärmar/telefoner.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska styla min meny lite mer och ska även färdigställa min framsida.
+
+# 2018-01-26
+
+## Vad har du gjort idag?
+
+Jag har färdigställt min meny ikon, lagt till en bakgrundsbild för sidan och börjat jobba på mina viktigaste divisioner.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag har lärt mig hur html läser in stylesheets då jag länge hade problem med att redigera min menyikon då html läste in min stylesheet innan den läste in den importerade stylesheeten för menyikon fonten. Detta löste sig enkelt genom att bara byta plats på dem.
+
+## Vad ska jag göra näste gång?
+
+Jag ska färdigställa mina divisioner på huvudsidan och få de att länka till nya delsidor för min hemsida.
+
 # 2018-01-19
 
 ## Vad har jag gjort idag?
