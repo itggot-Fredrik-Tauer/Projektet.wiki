@@ -1,3 +1,17 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+
+Jag har stylat klart min meny för navigation. Den har nu fått en transition och en fade.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Det var väldigt svårt att skapa en fade för min sida då jag stötte på många problem som att den fade-layern stoppade mig från att trycka på knappar på min sida, att jag inte kunde ändra storleken på faden och en många andra problem. Detta var för att när jag försökte debugga glömde jag att gå tillbaka till utgångsläget för fade-layern vilket ledde till att jag förstörde den mer och mer.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska skapa min första delsida.
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
