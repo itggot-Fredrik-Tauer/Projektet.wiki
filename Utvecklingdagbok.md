@@ -1,3 +1,17 @@
+# 2018-02-02
+
+## Vad har jag gjort idag?
+
+Jag har nästan gjort klart alla mina divisioner. Det är endast bokningsdivisionen kvar. Jag har även fortsatt styla några grejer.
+
+## Vad har jag lärt mig/vad var svårt?
+
+Jag hade problem med att faden för min hamburgarmeny inte åkte över text som jag hade manipulerat med position relative. Därför lärde jag mig hur man använde sig av z-index för att lösa problemet. Jag har även lärt mig form och input elementet. Det är svårt att anpassa sidan till olika mobiler. För tillfället funkar sidan för alla telefoner, men den är mest anpassad till Iphone SE.
+
+## Vad ska jag göra nästa gång?
+
+Finns ingen nästa gång, men jag vill gärna lära mig mer javascript.
+
 # 2018-02-09
 
 ## Vad har jag gjort idag?
