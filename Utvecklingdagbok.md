@@ -1,3 +1,13 @@
+#2018-03-16
+
+## Vad har jag gjort idag?
+
+Jag har lagt in mina psd filer i psd mappen och har använt mig av stasis för att skapa erb filer och scss filer för att få en css fil.
+
+## Vad har jag lärt mig vad var svårt?
+
+Jag har lärt mig lite mer om lagermasker i photoshop och lärt mig hur man använder stasis. Det var svårt att använda stasis då jag inte hade installerat sass. Har även lagt rätt file extension på mina bilder.
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
@@ -7,6 +17,10 @@ Jag har nästan gjort klart alla mina divisioner. Det är endast bokningsdivisio
 ## Vad har jag lärt mig/vad var svårt?
 
 Jag hade problem med att faden för min hamburgarmeny inte åkte över text som jag hade manipulerat med position relative. Därför lärde jag mig hur man använde sig av z-index för att lösa problemet. Jag har även lärt mig form och input elementet. Det är svårt att anpassa sidan till olika mobiler. För tillfället funkar sidan för alla telefoner, men den är mest anpassad till Iphone SE.
+
+## Vad ska jag göra nästa gång?
+
+Ta fram mina skisser och lägga dem i misc. Ska även spela in en video om min hemsida.
 
 ## Vad ska jag göra nästa gång?
 
