@@ -1,12 +1,28 @@
+#2018-03-23
+
+## Vad har jag gjort idag?
+
+Jag har ändrat mina klasser så att de inte längre krockar med varandra efter att ha blivit en css fil. Jag har börjat jobba på min desktop design.
+
+## Vad har jag lärt mig vad var svårt?
+
+Jag har lärt mig mer om hur scss fungerar och problem som kan uppstå. Det var svårt att få scss att fungera.
+
+
+
 #2018-03-16
 
 ## Vad har jag gjort idag?
 
 Jag har lagt in mina psd filer i psd mappen och har använt mig av stasis för att skapa erb filer och scss filer för att få en css fil.
 
-## Vad har jag lärt mig vad var svårt?
+## Vad har jag lärt mig/vad var svårt?
 
 Jag har lärt mig lite mer om lagermasker i photoshop och lärt mig hur man använder stasis. Det var svårt att använda stasis då jag inte hade installerat sass. Har även lagt rätt file extension på mina bilder.
+
+## Vad ska jag göra nästa gång?
+
+Jag ska spela in min sida med shareX och göra min desktop design.
 
 # 2018-02-02
 
